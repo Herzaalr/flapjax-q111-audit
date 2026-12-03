@@ -1,0 +1,13 @@
+{
+ "0xaf7f0f0fe64e4304a6e48f89b714b21746f0c0f6": {
+  "first_funder": null,
+  "funder_tx": null,
+  "funder_block": null,
+  "funder_time_cot": null,
+  "funder_amount_bnb": null,
+  "evidence": "EOA (code 0x), nonce 0, BNB balance 0 at latest (2026-11-21). Never funded with BNB. Re-checked at latest block 135876005 (2026-11-26): still EOA, nonce 0, balance 0 \u2014 never funded with BNB. Re-checked at latest block 136025502 (2026-11-27): still EOA, nonce 0, balance 0 \u2014 never funded with BNB. Re-checked at latest block 136620695 (2026-11-30): still EOA, nonce 0, balance 0 \u2014 never funded with BNB. Carried from a verified earlier audit (same recipient, never-funded status). Re-checked at latest block 137134518 (2026-12-03): still EOA, nonce 0, balance 0 \u2014 never funded with BNB.",
+  "flapjax_received": 25000,
+  "transfer_count": 1,
+  "_done": true
+ }
+}
