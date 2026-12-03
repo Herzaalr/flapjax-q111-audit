@@ -1,0 +1,9 @@
+{
+ "inbound_count": 0,
+ "inbound": [],
+ "balance_before": "847235098058042743969280707",
+ "balance_after": "847210098058042743969280707",
+ "outflow_flapjax": 25000,
+ "first_block": 136554652,
+ "last_block": 136746430
+}
